@@ -7,11 +7,8 @@ dependencies = []
 
 [project.urls]
 Repository = "https://github.com/andi-94/ComfyUI-SimpleBundler"
-Documentation = "https://github.com/andi-94/ComfyUI-SimpleBundler/wiki"
-"Bug Tracker" = "https://github.com/andi-94/ComfyUI-SimpleBundler/issues"
 
 [tool.comfy]
 PublisherId = "andilink"
 DisplayName = "ComfyUI-SimpleBundler"
 Icon = ""
-includes = []
