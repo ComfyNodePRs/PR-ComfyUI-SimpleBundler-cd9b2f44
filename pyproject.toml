@@ -1,0 +1,17 @@
+[project]
+name = "ComfyUI-SimpleBundler"
+description = "Combine multiple wires of any type into a single BUNDLE wire and unpack them anywhere in your workflow to speed up graph building and minimize visual clutter."
+version = "1.0.0"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/andi-94/ComfyUI-SimpleBundler"
+Documentation = "https://github.com/andi-94/ComfyUI-SimpleBundler/wiki"
+"Bug Tracker" = "https://github.com/andi-94/ComfyUI-SimpleBundler/issues"
+
+[tool.comfy]
+PublisherId = "andilink"
+DisplayName = "ComfyUI-SimpleBundler"
+Icon = ""
+includes = []
